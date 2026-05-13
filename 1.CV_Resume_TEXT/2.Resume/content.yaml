@@ -1,0 +1,241 @@
+BasicInfo:
+  FirstName: BERK
+  LastName: AYDAŞGİL
+  Photo: img5/avatar.jpg
+  Contacts:
+    - Icon: fas fa-phone
+      Info: +90 537 727 79 92
+      Link:
+    - Icon: fas fa-envelope
+      Info: berkaydasgil@gmail.com
+      Link: mail
+    - Icon: fab fa-linkedin-in
+      Info: berkaydasgil
+      Link: linkedin
+    - Icon: fas fa-globe
+      Info: berkaydasgil.com
+      Link: website
+    - Icon: fas fa-map-marker-alt
+      Info: Kocaeli
+      Link:
+
+
+Profile: Berk is a computer engineer with over 4 years of diverse experience. Worked on SAP projects as a technical consultant for 2.5 years and automated warehouse WMS as a WMS technical/functional specialist for 1 year. Other than this commercial experience, for 3 years, he worked in a research-oriented CS Master's program specializing in big data/AI technologies. He has made significant project contributions working in industries such as supply chain (in-house), IT consulting (in-house), energy (consulting) and confectionery manufacturing (consulting). Fluent in English and Turkish.
+#Berk is a computer engineer with over six years of diverse experience, including 3 years as an SAP consultant and 3 years in a research-based CS Master's program specializing in big data. He excels in SAP, data and cloud technologies and has made significant project contributions working in industries such as energy, geo-data and information services, and confectionery manufacturing. Berk works for non-profits and is also a passionate community contributor who shares his expertise through various speaking engagements and training sessions, including presenting at SAP SIT Netherlands 2022. Fluent in English and Turkish.
+# Berk is a computer engineer with over five years of professional experience, including three years in a research-focused Master's program and 2.5 years as a SAP consultant, where he specialized in a broad spectrum of SAP technologies. Following his graduation, he quickly became proficient in SAP, contributing to major projects and leveraging his expertise to support non-profit initiatives with their efforts in cloud platforms. An active community member, Berk has shared his knowledge through public speaking and training sessions. He holds a Master's degree in Computer Science from Amsterdam and Vrije Universities, with a focus on big data systems that further involves large-scale data processing, performance analysis, and quality requirements. Berk's passion for deep learning has fueled various projects, from medical to remote sensory imaging. Fluent in English and Turkish, he is currently expanding his linguistic skills by learning Dutch.
+
+Experience:
+  - Employer: Hayat
+  - Place: Kocaeli, TR
+    Positions:
+      - Title: WMS Technical/Functional Specialist
+        Date: APR 2025 - APR 2026
+        Details:
+#          - TODO: Tekrardan formatlanacak Hugo Template.
+          - Worked on development related to performance optimizations and efficiency analysis for automated warehouse WMS and supply chain operation softwares. Worked with the team of Mecalux (Spanish WMS vendor) collaborated on the development such as warehouse location search, defragmentation and shipping stock assignment
+          - Developed custom software and systems to improve warehouse fragmentation, sparsity but also the stacker crane behavior for more efficient warehouse outbound movements.
+          - Worked on technical/functional optimizations of e-commerce, promotion, replenishment and shipping operations.
+          - Worked on projects that have technical debt, that are considered legacy software. Primarily consisting of Oracle SQL-PL/SQL and .Net Applications. Maintained and refactored them. Did performance optimization work on their execution.
+          - Managed external servers and our software configurations on it to manage various supply chain operations. This involved custom WMS related software, external integrations to the WMS such as SAP MII and many other components.
+        Badges: ['Automated Warehouse Mecalux', 'Supply Chain', 'Oracle', 'SQL, PL/SQL', 'C#', 'Python', 'SAP-to-thirdparty Integration']
+
+  - Employer: Accenture
+    Place: Amsterdam, NL
+    Positions:
+
+      - Title: SAP Technical Developer
+        Date: OCT 2021 - APR 2024
+        Details:
+          - I have developed a variety of SAP solutions (primarily SD, MM, FI), including ABAP GUI reports, Fiori apps from OData Services, Business Analytics reports.
+          - I have engineered performance-optimized solutions utilizing custom algorithms, such as duplicate detection and fuzzy search capabilities mainly driven by CDS views and AMDP procedures.
+          - I have orchestrated data synchronization of material master data across SAP systems (S4/HANA and R3), leveraging OOP and RFC.
+          - I worked on S/4HANA to Azure Data Factory integration. Developed CDS views for SAP Gateway.
+
+        Badges: ['ABAP', 'CDS', 'AMDP', 'SQLScript', 'Fiora OData Services', 'S4/HANA', 'R3','Performance Optimization']
+        
+      - Title: IT Consulting
+        Date:
+        Details:
+          - I shared my expertise on SQLScript performance optimizations at an annual global SAP event (SAP Internal Track 2022).
+          - I collected functional and quality requirements for a sustainable product recommendation system on GCP. I was responsible for delivering architectural design documents for cloud infrastructure and analyzing the associated operational costs.
+          - I collaborated with various project managers to provide answers to some of their existing feasibility questions on data warehouses and cloud automation. I researched the internals of cutting-edge technologies and attended events to consult with field experts.
+          - I participated in events to interact with the community and technology experts to derive answers for some of our client's and in-house questions. These were mainly related to Cloud/Data driven technologies.  
+
+  - Employer: Universiteit van Amsterdam & Vrije Universiteit
+    Place: Amsterdam, NL
+    Positions:
+     
+      - Title: Big Data and Deep Learning
+        Date: SEP 2018 - AUG 2021
+        Details:
+          - I did my master's thesis on the topic of benchmarking and scaling biomedical image segmentation task under U-net architecture on DAS5 super computer cluster. Designed and implemented an end-to-end deep learning benchmark to analyze U-net scalability with various distribution models.
+          - I wrote a systematic literature review on deep learning benchmarking that included studies from 4 to 5 years to capture the most recent progress in the field.
+          - I implemented an end-to-end large-scale data pipeline to detect illegal buildings in the Netherlands. Processed 1.5 terabytes of point cloud data and used a convolutional neural network and public real-estate registration data for the detection. Created a visualization to display the results of the research on the map.
+          - I created an interactive information visualization system for exploring the link between crime and socio-economic status in Amsterdam City Area.
+          - I worked on various data mining and machine learning projects, on topics such as hotel booking search ranking, mobile phone usage effects over patient mood, assessing quantified self data of sport or daily activities.
+        
+        Badges: ['Semantic Image Segmentation','Deep Learning','U-net','Gpipe','Horovod', 'PyTorch','Python', 'Machine learning', 'D3.js']
+      
+      - Title: Cloud and Distributed Systems
+        Date:
+        Details:
+          - I designed and implemented a distributed sorting algorithm on AWS, Azure, Vultr, and DAS5 clusters. Compared the alternatives for algorithms and designed for high performance, strong scalability, and fault tolerance features. Finally, reported cost and performance findings and comparisons for Cloud services.
+          - I scaled a Flask-based web service on DAS4 super computer cluster using Docker containers. Configured its orchestration and the underlying network. Finalized this work by writing a literature review on computer clouds and peer-to-peer networks.
+          - I devised and delivered system architecture documents for the Berichtenbox (Message Box) app in collaboration with technical and non-technical stakeholders (Logius), establishing functional and quality requirements. This involved incorporating services of several government organizations under one managed platform for the citizens.
+          - I participated in weekly sessions in which I worked on designs, presentations, and seminar discussions relating to distributed systems. Designed and iterated on my design works in a weekly schedule which would be finalized with a presentation to discuss the work I have done with my colleagues. Some goals for these design sessions ranged on topics such as systems consistency, performance scaling, fault tolerance, and resource management.
+          - I worked on text data for an entity linking task. Linked Wikidata entities to a knowledge base hosted on an Elastic Search endpoint. Created greedy and then later more elaborate strategies to achieve higher accuracy. Finally, to increase the performance, scaled this project using Apache Spark.
+      
+        Badges: ['Javascript', 'Flask','Docker','Kubernetes', 'YAML', 'Redis', 'Cassandra', 'Requirements Engineering', 'Software Architecture', 'OpenMPI', 'AWS' , 'Vultr', 'C++', 'Natural Language Processing (NLP)','Elastic Search','Spark','Spacy', 'AWS','SURFSara', 'Hadoop','Spark', 'Tensorflow', 'Python']  
+  
+  - Employer: University of Economics
+    Place: Izmir, TR
+    Positions:
+    
+      - Title: Bachelor's Thesis and Courses
+        Date: SEP 2013 - JUL 2017
+        Details:
+          - I researched image super-resolution through sparse coupled dictionaries for bachelor's thesis.
+          - I gained foundational knowledge in operating systems, algorithms, data structures, and cryptography, alongside practical experience in software design patterns.
+    
+        Badges: ['C++','Python', 'Wireshark', 'Assembly', 'C', 'Image Super Resolution', 'Machine Learning','MATLAB']
+
+  - Employer: Baknet, Bakioğlu Holding
+    Place: Izmir, TR
+    Positions:
+      - Title: Internship
+        Date: JUL 2016 - AUG 2016
+        Details:
+          - I was thought about Canias ERP, got a enchaned understanding of ERP systems and the waterfall development methodology.
+        
+        Badges: ['Canias ERP','Waterfall']
+
+  - Employer: BilgeAdam Technologies
+    Place: Izmir, TR
+    Positions:
+      - Title: Microsoft Developer Bootcamp
+        Date: JAN 2014 - JUN 2014
+        Details:
+          - I completed a comprehensive Microsoft certified developer Bootcamp, covering desktop, web with .NET technologies.
+        Badges: ['.Net','ASP.NET','Microsoft SQL Server','C#']
+
+
+Education:
+  - Course: MSc in Computer Science
+    Place: Universiteit van Amsterdam & Vrije Universiteit
+    Date: SEP 2018 - AUG 2021
+    Details: Specialised in big data technologies.
+  - Course: BSc in Computer Engineering
+    Place: University of Economics
+    Date: SEP 2013 - JUL 2017
+    Details:
+
+  - Family: Current Role Technical Skills
+    Items:
+      - Oracle 
+      - SQL - PL/SQL
+      - Python
+      - C#
+      - Troubleshooting/Debugging/Refactoring
+
+  - Family: SAP Development
+    Items:
+      - ABAP
+      - CDS
+      - ADMP
+      - S4/HANA-R3
+
+  # - Family: Data Engineering
+  #   Items:
+  #     - Databricks
+  #     - Azure Data Factory
+  #     - Spark
+  #     - Hadoop
+  #     - Datasphere
+
+  # - Family: Cloud Engineering
+  #   Items:
+  #     - Terraform
+  #     - AWS
+  #     - Azure
+  #     - GCP
+  #     - Docker
+  #     - Kubernetes
+      
+  # - Family: Programming Languages
+  #   Items:
+  #     - Python
+  #     - C#
+  #     - Java
+
+
+# Skills:
+#   - Family: Programming
+#     Items:
+#       - Python
+#       - Java
+#       - C++
+#       - .Net
+#       - SQL
+#       - Bash
+#   - Family: Frameworks
+#     Items:
+#       - Spark
+#       - Hadoop
+#       - Kubernetes
+#       - Kafka
+#       - Flask
+#       - Django
+#   - Family: Developer Tools
+#     Items:
+#       - Git
+#       - Docker
+#       - Github Actions
+#       - Wireshark
+#       - Anaconda environment
+#       - Linux software
+#   - Family: Databases
+#     Items:
+#       - Redis
+#       - Cassandra
+#       - PostgreSQL
+#       - Elastic Search
+#   - Family: Application Servers
+#     Items: 
+#       - Apache Tomcat
+#       - Glassfish
+#   - Family: Misc
+#     Items:
+#       - D3.js
+#       - Jupyter Notebook
+#       - LaTeX
+
+##### BACKUP SKILLS SECTION ######
+
+######
+
+Languages:
+  - Name: Turkish
+    Level: Native
+  - Name: English
+    Level: Bilingual/ C2
+
+Diplomas: 
+  - SAP Certified Development Specialist - ABAP for SAP HANA 2.0 | E_HANAEW_18
+  - Microsoft Azure Data Engineering Associate
+  - Databricks Lakehouse Fundamentals
+  - .NET Microsoft Certified Developer
+
+Education:
+  - Vrije Universiteit | Computer Science
+  - Universiteit van Amsterdam | Computer Science
+  - İzmir Ekonomi Üniversitesi | Computer Engineering
+
+# Interests:
+#  - Technical writing
+#  - Playing guitar
+#  - Learning languages
+#  - Blogging
+#  - Composing music
+
+
+

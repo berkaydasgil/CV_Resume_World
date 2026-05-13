@@ -1,0 +1,13 @@
+.interests {
+    display: block;
+    -moz-column-count: 2;
+    column-count: 2;
+    width: 100%;
+    text-align: right;
+    @include avoid-break;
+    white-space: nowrap;
+
+    &__item:nth-child(n) {
+        text-align: left;
+    }
+}

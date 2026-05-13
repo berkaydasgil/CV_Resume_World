@@ -1,0 +1,34 @@
+{{ if .Site.Data.content.BasicInfo.Contacts }}
+<div class="sideSection contact">
+    <ul>
+        {{ range $index, $elem := .Site.Data.content.BasicInfo.Contacts }}
+        {{ if eq $elem.Link "mail" }}
+        <li class="contact__item">
+            <i class="{{ .Icon }}"></i>
+            <a href="mailto:{{ $elem.Info }}">
+                {{- .Info | safeHTML -}}
+            </a>
+        </li>
+        {{ else if eq $elem.Link "website" }}
+        <li class="contact__item">
+            <i class="{{ .Icon }}"></i>
+            <a href="https://www.{{$elem.Info }}">
+                {{- .Info | safeHTML -}}
+            </a>
+        </li>
+        {{ else if eq $elem.Link "linkedin" }}
+        <li class="contact__item">
+            <i class="{{ .Icon }}"></i>
+            <a href="https://www.linkedin.com/in/{{$elem.Info }}">
+                {{- .Info | safeHTML -}}
+            </a>
+        </li>
+        {{ else }}
+        <li class="contact__item">
+            <i class="{{ .Icon }}"></i><span>{{ .Info | safeHTML }}</span>
+        </li>
+        {{ end }}
+        {{ end }}
+    </ul>
+</div>
+{{ end }}

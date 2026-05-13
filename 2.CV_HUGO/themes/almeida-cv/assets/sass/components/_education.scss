@@ -1,0 +1,14 @@
+.education {
+    &__item:nth-of-type(n+1) {
+        @include avoid-break;
+        width: 50%;
+        float: left;
+        text-align: left;
+    }
+    &__item:nth-of-type(n+2) {
+        @include avoid-break;
+        width: 50%;
+        float: left;
+        text-align: right;
+    }
+}
