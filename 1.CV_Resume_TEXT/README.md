@@ -1,3 +1,10 @@
-1- Make the changes in text_cv_resume repo and the content.yaml file under CV and Resume respectively.
-2- After you completed the changes copy the respective content.yaml file to cv_proper or resume_proper under data/
-3- run hugo server
+1. Make the changes in the `text_cv_resume` repo and update the `content.yaml` file under `CV/` and `Resume/` respectively.
+
+2. After completing the changes, copy the respective `content.yaml` file to:
+   - `data/cv_proper/`
+   - `data/resume_proper/`
+
+3. Run:
+
+```bash
+hugo server
