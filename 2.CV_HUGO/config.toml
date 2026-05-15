@@ -3,6 +3,7 @@ languageCode = "en-us"
 defaultContentLanguage = "en"
 theme = "almeida-cv"
 title = "Example - CV"
+disablePathToLower = true
 
 [params]
 colorDark = "#080A0D" #754312, 212933, 666,212933, 181E25,101419,080A0C

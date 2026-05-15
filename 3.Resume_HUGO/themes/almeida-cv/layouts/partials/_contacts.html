@@ -23,6 +23,13 @@
                 {{- .Info | safeHTML -}}
             </a>
         </li>
+        {{ else if eq $elem.Link "resume" }}
+        <li class="contact__item">
+            <i class="{{ .Icon }}"></i>
+            <a href="{{ $elem.Info }}" target="_blank" rel="noopener noreferrer">
+                Resume
+            </a>
+        </li>
         {{ else }}
         <li class="contact__item">
             <i class="{{ .Icon }}"></i><span>{{ .Info | safeHTML }}</span>

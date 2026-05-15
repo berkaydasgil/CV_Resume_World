@@ -31,38 +31,22 @@ Experience:
       - Title: SAP Development Analyst
         Date: SEP 2021 - Present
         Details:
-          - While simultaneously participating in the development task, I led a group of 3 technical developers to develop a large number of CDS views (140) to enable data ingestion from S/4HANA to Azure. After completion, I joined at Azure data engineering team and worked on Azure integration, Azure Data Factory, and Databricks.
-
-      - Title: 
-        Date: 
-        Details:
-          - Orchestrated data synchronization of material master data across SAP systems (S4/HANA and R3) leveraging OOP and RFC. 
-      
-      - Title: 
-        Date: 
-        Details:
-          - Developed a variety of SAP solutions, including BTP Cloud, ABAP GUI reports, Fiori apps from OData services, and Business Analytics reports. 
-     
-      - Title: 
-        Date: 
-        Details:
-          - Engineered performance-optimized solutions utilizing custom algorithms, such as duplicate detection and fuzzy search capabilities for Fiori apps.
-
-      - Title: 
-        Date: 
-        Details:
-          - Shared expertise on SQLScript performance optimizations at an annually organized global SAP event (SIT 2022).
-
-      - Title: 
-        Date: 
-        Details:
-          - Led the design of functional and quality requirements for a sustainable product recommendation system on GCP. Delivered architectural design documents for cloud infrastructure, analyzed associated operational costs.
-
-      - Title: 
-        Date: 
-        Details:
-          - Collaborated with various project managers to provide answers to some of their existing feasibility questions. Researched the internals of cutting edge technologies and attended to events to consult with the field experts.
+          - While simultaneously participating in the development task, I led a group of 3 technical developers to develop a large number of CDS views (140) to enable data ingestion from S/4HANA to Azure. 
+          - I have orchestrated data synchronization of material master data across SAP systems (S4/HANA and R3), leveraging OOP and RFC.
+          - I have developed a variety of SAP solutions, including BTP Cloud, ABAP GUI reports, Fiori apps from OData Services, and Business Analytics reports. I have worked on BTP Cloud collaborations and performance optimizations.
+          - I have engineered performance-optimized solutions utilizing custom algorithms, such as duplicate detection and fuzzy search capabilities, for Fiori apps.
+          - I shared my expertise on SQLScript performance optimizations at an annual global SAP event (SIT 2022).
         
+        Title: Cloud Solutions Engineer
+        Date: SEP 2021 - Present
+        Details:
+          - I joined the Azure data engineering team and worked on S/4HANA to Azure integration, Azure Data Factory, and Databricks.
+          - I collected functional and quality requirements for a sustainable product recommendation system on GCP. I was responsible for delivering architectural design documents for cloud infrastructure and analyzing the associated operational costs.
+          - I collaborated with various project managers to provide answers to some of their existing feasibility questions on data warehouses and cloud automation. I researched the internals of cutting-edge technologies and attended events to consult with field experts.
+          - I developed a comprehensive Terraform configuration for infrastructure automation, optimizing network settings, implementing IAM security protocols, automating deployments, and managing firewall settings to enhance security and compliance.
+
+
+
         Badges: ['ABAP', 'CDS', 'AMDP', 'SQLScript', 'CAP', 'Fiori', 'HANA', 'S4/HANA', 'R3', 'BTP Cloud', 'GCP', 'Azure', 'Databricks', 'Azure Data Factory', 'Python', 'Java', 'Node.js', 'TypeScript', 'Product Recommendation System', 'High Performance Duplicate Detection', 'Terraform', 'Datasphere']
 
 
@@ -70,58 +54,26 @@ Experience:
     Place: Amsterdam, NL
     Positions:
      
-      - Title: Master's Thesis and Literature Review
-        Date: JAN 2021 - AUG 2021
+      - Title: Big Data Engineer and Deep Learning Specialist
+        Date: SEP 2018 - AUG 2021
         Details:
-          - Did my master's thesis on the topic of benchmarking and scaling biomedical image segmentation task under U-net architecture on DAS5 super computer cluster. Designed and implemented an end-to-end deep learning benchmark to analyze U-net scalability with various distribution models.  
-      
-      - Title:
-        Date: 
-        Details:
-          - Wrote a systematic literature review on deep learning benchmarking that included studies from 4 to 5 years to capture the most recent progress in the field. 
-      
+          - Did my master's thesis on the topic of benchmarking and scaling biomedical image segmentation task under U-net architecture on DAS5 super computer cluster. Designed and implemented an end-to-end deep learning benchmark to analyze U-net scalability with various distribution models.
+          - Wrote a systematic literature review on deep learning benchmarking that included studies from 4 to 5 years to capture the most recent progress in the field.
+          - Implemented an end-to-end large-scale data pipeline to detect illegal buildings in the Netherlands. Processed 1.5 terabytes of point cloud data and used a convolutional neural network and public real-estate registration data for the detection. Created a visualization to display the results of the research on the map.
+          - Created an interactive information visualization system for exploring the link between crime and socio-economic status in Amsterdam City Area.
+          - Worked on various data mining and machine learning projects, on topics such as hotel booking search ranking, mobile phone usage effects over patient mood, assessing quantified self data of sport or daily activities.
+        
         Badges: ['Semantic Image Segmentation','Deep Learning','U-net','Gpipe','Horovod', 'PyTorch','Python']
       
-      - Title: Master's Courses
-        Date: SEP 2018 - DEC 2019
+      - Title: Cloud and Distributed Systems Engineer
+        Date: SEP 2018 - AUG 2021
         Details:
-          - Implemented an end-to-end large-scale data pipeline to detect illegal buildings in the Netherlands. Processed 1.5 terabytes of point cloud data and used a convolutional neural network and public real-estate registration data for the detection. Created a visualization to display the results of the research on the map.
-
-      - Title:
-        Date: 
-        Details:
-          - Worked on text data for an entity linking task. Linked Wikidata entities to a knowledge base hosted on an Elastic Search endpoint. Created greedy and then later more elaborate strategies to achieve higher accuracy. Finally to increase the performance, scaled this project using Apache Spark. 
-
-      - Title:
-        Date: 
-        Details:
-          - Designed and implemented a distributed sorting algorithm on AWS, Azure, Vultr, and DAS5 clusters. Compared the alternatives for algorithms and designed for high performance, strong scalability, and fault tolerance features. Finally reported cost and performance findings and comparisons for Cloud services. 
-
-      - Title:
-        Date: 
-        Details:
-          - Devised and delivered system architecture documents for the Berichtenbox (Message Box) app in collaboration with technical and non-technical stakeholders (Logius), establishing functional and quality requirements. Which involved incorporating services of several government organizations under one managed platform for the citizens.
-
-      - Title:
-        Date: 
-        Details:
-          - Participated in weekly sessions in which I worked on designs, presentations, and seminar discussions relating to distributed systems. Designed and iterated on my design works in a weekly schedule which would be finalized with a presentation to discuss the work I have done with my colleagues. Some goals for these design sessions ranged on the topics such as systems consistency, performance scaling, fault tolerance, and resource management.
-
-      - Title: 
-        Date:
-        Details:
-          - Scaled a Flask-based web service on DAS4 super computer cluster using docker containers. Configured its orchestration and the underlying network. Finalized this work by writing a literature review on computer clouds and peer-to-peer networks.
-  
-      - Title:
-        Date: 
-        Details:
-          - Created an interactive information visualization system for exploring the link between crime and socio-economic status in Amsterdam City Area.
-
-      - Title:
-        Date: 
-        Details:
-          - Worked on various data mining and machine learning projects, on topics such as hotel booking search ranking,  mobile phone usage effects over patient mood, assessing quantified self data of sport or daily activities.
-        
+          - Designed and implemented a distributed sorting algorithm on AWS, Azure, Vultr, and DAS5 clusters. Compared the alternatives for algorithms and designed for high performance, strong scalability, and fault tolerance features. Finally, reported cost and performance findings and comparisons for Cloud services.
+          - Scaled a Flask-based web service on DAS4 super computer cluster using Docker containers. Configured its orchestration and the underlying network. Finalized this work by writing a literature review on computer clouds and peer-to-peer networks.
+          - Devised and delivered system architecture documents for the Berichtenbox (Message Box) app in collaboration with technical and non-technical stakeholders (Logius), establishing functional and quality requirements. This involved incorporating services of several government organizations under one managed platform for the citizens.
+          - Participated in weekly sessions in which I worked on designs, presentations, and seminar discussions relating to distributed systems. Designed and iterated on my design works in a weekly schedule which would be finalized with a presentation to discuss the work I have done with my colleagues. Some goals for these design sessions ranged on topics such as systems consistency, performance scaling, fault tolerance, and resource management.
+          - Worked on text data for an entity linking task. Linked Wikidata entities to a knowledge base hosted on an Elastic Search endpoint. Created greedy and then later more elaborate strategies to achieve higher accuracy. Finally, to increase the performance, scaled this project using Apache Spark.
+      
         Badges: ['Machine learning', 'D3.js','Javascript', 'Flask','Docker','Kubernetes', 'YAML', 'Redis', 'Cassandra', 'Requirements Engineering', 'Software Architecture', 'OpenMPI', 'AWS' , 'Vultr', 'C++', 'Natural Language Processing (NLP)','Elastic Search','Spark','Spacy', 'AWS','SURFSara', 'Hadoop','Spark','Tensorflow', 'Python']  
   
   - Employer: University of Economics
@@ -131,18 +83,13 @@ Experience:
       - Title: Bachelor's Thesis and Courses
         Date: SEP 2013 - JUL 2017
         Details:
-          - Did my bachelor's thesis on image super-resolution that inferred higher resolution space via sparse coupled dictionaries.
+          - Researched image super-resolution through sparse coupled dictionaries for bachelor's thesis, contributing to advancements in image processing techniques.
     
       - Title:
         Date: 
         Details:
-          - Took courses on operating systems, algorithms and data structures, software design patterns, cryptography, embedded systems.
+          - Gained foundational knowledge in operating systems, algorithms, data structures, and cryptography, alongside practical experience in software design patterns.
     
-      - Title:
-        Date: 
-        Details:
-          - Also took out of the field, business related courses, one of which was about creating a startup. It led me to pitch my mobile app startup idea to angel investors.
-        
         Badges: ['C++','Python', 'Wireshark', 'Assembly', 'C', 'Image Super Resolution', 'Machine Learning','MATLAB']
 
   - Employer: Baknet, Bakioğlu Holding
@@ -151,7 +98,7 @@ Experience:
       - Title: Internship
         Date: JUL 2016 - AUG 2016
         Details:
-          - Worked on Canias ERP software. Gave a presentation on a technical topic of my choice. Experienced a team that utilized waterfall methodology.
+          - Gained hands-on experience with Canias ERP software, enhancing understanding of ERP systems and the waterfall development methodology.
         
         Badges: ['Canias ERP','Waterfall']
 
@@ -161,7 +108,7 @@ Experience:
       - Title: Microsoft Developer Bootcamp
         Date: JAN 2014 - JUN 2014
         Details:
-          - Participated in a Microsoft certified developer Bootcamp, that incorporated technologies involving desktop, web, and mobile platforms.
+          - Completed a comprehensive Microsoft certified developer Bootcamp, covering desktop, web, and mobile development with .NET technologies.
         Badges: ['.Net','ASP.NET','Microsoft SQL Server','C#']
 
 
